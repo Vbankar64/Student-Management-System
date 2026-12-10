@@ -1,0 +1,26 @@
+[
+    {
+        "roll_no": "101",
+        "name": "Vrushali",
+        "branch": "CSE",
+        "marks": 95.0
+    },
+    {
+        "roll_no": "102",
+        "name": "Asha",
+        "branch": "IT",
+        "marks": 90.0
+    },
+    {
+        "roll_no": "201",
+        "name": "Rushi",
+        "branch": "Computer Science",
+        "marks": 96.0
+    },
+    {
+        "roll_no": "105",
+        "name": "Tina",
+        "branch": "ECE",
+        "marks": 89.0
+    }
+]

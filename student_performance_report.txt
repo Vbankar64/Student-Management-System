@@ -1,0 +1,22 @@
+========== STUDENT PERFORMANCE REPORT ==========
+Total Students: 2
+Class Average: 92.50
+Highest Marks: 95.0
+Lowest Marks: 90.0
+
+----- Pass and Fail Report -----
+Passed Students: 2
+Failed Students: 0
+Pass Percentage: 100.00%
+Fail Percentage: 0.00%
+
+----- Grade Distribution -----
+A+: 2 students
+
+----- Top Performing Student -----
+Name: Vrushali
+Roll Number: 101
+Branch: CSE
+Marks: 95.0
+
+================================================
