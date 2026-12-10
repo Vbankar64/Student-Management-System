@@ -49,3 +49,9 @@ python student_management.py
 
 ## Author
 Vrushali Bankar
+
+## Project Screenshots
+
+### Student Management System Menu
+
+![Student Management System](Screenshot/Student_Management_System.png)
